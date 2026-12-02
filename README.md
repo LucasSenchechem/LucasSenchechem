@@ -32,8 +32,9 @@ I'm passionate about technology, problem-solving and continuous learning. Curren
 ## GitHub Stats
 
 <div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=LucasSenchechem&show_icons=true&theme=github_dark&hide_border=true"/>
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LucasSenchechem&layout=compact&theme=github_dark&hide_border=true"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=LucasSenchechem&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=LucasSenchechem&theme=github_dark" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=LucasSenchechem&theme=github_dark" />
 </div>
 
 ## Connect with me
